@@ -1,1 +1,11 @@
-Welcome to the Solitary wiki!
+Welcome to the Solitary! This project was created by (((THEM))).
+
+What is Solitary
+Solitary is a Unity-based puzzle game tells the story of a lone astronaut. 
+
+How to run
+
+
+How to Test
+
+How to contribute
