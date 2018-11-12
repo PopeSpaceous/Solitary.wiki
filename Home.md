@@ -1,5 +1,5 @@
 # Development Has Become Open
-
+![Solitary](https://raw.githubusercontent.com/PopeSpaceous/Solitary/master/ReadmeAssets/solitary_main_screen.PNG)
 # [Cutting Edge Release Demo](http://compileofcrap.com/Solitary/)
 
 ## Who can contribute?
