@@ -9,7 +9,7 @@ Everyone can! (and I mean everyone)
 
 All you have to do to get started is read up on this documentation.  
 
-[Get Started Guide](https://github.com/PopeSpaceous/Solitary/blob/master/Setup.md)
+[Get Started Guide](https://github.com/PopeSpaceous/Solitary/wiki/Getting-Started)
 
 [Contribution Suggestions](Contribution.md)  
 
