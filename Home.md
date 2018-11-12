@@ -1,5 +1,4 @@
 # Development Has Become Open
-<img src='ReadmeAssets/solitary_main_screen.PNG'>  
 
 # [Cutting Edge Release Demo](http://compileofcrap.com/Solitary/)
 
