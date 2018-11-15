@@ -9,9 +9,9 @@ Everyone can! (and I mean everyone)
 
 All you have to do to get started is read up on this documentation.  
 
-[Get Started Guide](Setup.md)
+[Get Started Guide](https://github.com/PopeSpaceous/Solitary/blob/master/Setup.md)
 
-[Contribution Suggestions](Contribution.md)  
+[Contribution Suggestions](https://github.com/PopeSpaceous/Solitary/blob/master/Contribution.md)  
 
 And/or join the [Development DiscordApp Group](https://discord.gg/22htXJf)!
 
