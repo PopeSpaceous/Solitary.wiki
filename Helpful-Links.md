@@ -1,6 +1,8 @@
 # Art Assets
 Helpful asset links
 
+When Contributing art assets please use Either Gimp or Photoshop, and export them as a PNG and please use a transparent background. 
+
 [https://www.deviantart.com/gasara/art/Pixel-Art-Tutorial-Basics-for-Beginners-356743783](https://www.deviantart.com/gasara/art/Pixel-Art-Tutorial-Basics-for-Beginners-356743783)
 
 [http://gimpforums.com/thread-how-to-set-up-gimp-for-pixel-art](http://gimpforums.com/thread-how-to-set-up-gimp-for-pixel-art)
